@@ -47,3 +47,5 @@ __pycache__/
 .DS_Store
 .vscode/
 .idea/
+AGENTS.md
+AGENTS.ko.md
